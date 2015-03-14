@@ -11,7 +11,7 @@ Variables/primitives/methods exercise
 9. Add the values from 8 together, and store that value.
 
 Conditionals and Loops exercises
-
+http://docs.oracle.com/javase/tutorial/java/nutsandbolts/if.html
 http://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
 
 1. Print the numbers from 1 to 10 (for i)
@@ -21,6 +21,11 @@ http://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
 5. Print the numbers evenly divisible by 3 from 1 to 10
 
 Arrays, Strings, Lists, and Maps Exercises
+
+http://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+http://docs.oracle.com/javase/tutorial/java/data/strings.html
+http://docs.oracle.com/javase/tutorial/collections/interfaces/list.html
+http://docs.oracle.com/javase/tutorial/collections/interfaces/map.html
 
 1. Declare and initialize two strings
 2. Check to see if those two strings are equal
