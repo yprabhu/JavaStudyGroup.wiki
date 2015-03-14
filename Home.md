@@ -1,6 +1,6 @@
 Variables/primitives/methods exercise
 
-1. Declare a variable of each of the primitive types
+1. Declare a variable of each of the primitive types: http://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
 2. Initialize each of the variables
 3. Declare and initialize on the same line a variable of at least 3 of the each types
 4. Create a method that takes 2 ints and returns their sum
