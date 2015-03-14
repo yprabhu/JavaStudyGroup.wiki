@@ -11,6 +11,7 @@ Variables/primitives/methods exercise
 9. Add the values from 8 together, and store that value.
 
 Conditionals and Loops exercises
+
 http://docs.oracle.com/javase/tutorial/java/nutsandbolts/if.html
 http://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
 
