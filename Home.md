@@ -33,7 +33,7 @@ http://docs.oracle.com/javase/tutorial/collections/interfaces/map.html
 3. Declare an array of numbers
 *  Print each of the array numbers in exercise 3 out (for in or for i)
 4. Write a method that takes an array of numbers, and sums all of the numbers in the array, and returns that sum
-5. Create a list of Strings
+5. Create a list of Strings http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html
 * Add 3 strings to it
 * Remove the second string from the list
 6. Create a Map
