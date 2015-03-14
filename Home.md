@@ -22,6 +22,7 @@ http://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
 
 Arrays, Strings, Lists, and Maps Exercises
 
+http://docs.oracle.com/javase/7/docs/api/java/lang/String.html
 http://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
 http://docs.oracle.com/javase/tutorial/java/data/strings.html
 http://docs.oracle.com/javase/tutorial/collections/interfaces/list.html
