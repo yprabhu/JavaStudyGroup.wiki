@@ -17,9 +17,8 @@ http://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
 
 1. Print the numbers from 1 to 10 (for i)
 2. Print the numbers from 10 to 1 (for i)
-3. Create an array of 5 numbers, print each of them out (for in or for i)
-4. Print the odd numbers from 1 to 10
-5. Print the numbers evenly divisible by 3 from 1 to 10
+3. Print the odd numbers from 1 to 10
+4. Print the numbers evenly divisible by 3 from 1 to 10
 
 Arrays, Strings, Lists, and Maps Exercises
 
@@ -31,6 +30,7 @@ http://docs.oracle.com/javase/tutorial/collections/interfaces/map.html
 1. Declare and initialize two strings
 2. Check to see if those two strings are equal
 3. Declare an array of numbers
+* Create an array of 5 numbers, print each of them out (for in or for i)
 4. Write a method that takes an array of numbers, and sums all of the numbers in the array, and returns that sum
 5. Create a list of Strings
 * Add 3 strings to it
