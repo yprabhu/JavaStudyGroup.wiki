@@ -3,7 +3,7 @@ Variables/primitives/methods exercise
 1. Declare a variable of each of the primitive types: http://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
 2. Initialize each of the variables
 3. Declare and initialize on the same line a variable of at least 3 of the each types
-4. Create a method that takes 2 ints and returns their sum
+4. Create a method that takes 2 ints and returns their sum http://docs.oracle.com/javase/tutorial/java/javaOO/methods.html
 5. Call this method and make sure it works
 6. Create a method that takes two ints and returns the modulo (remainder) of the first one, divided by the second
 7. Call this method and make sure it works
