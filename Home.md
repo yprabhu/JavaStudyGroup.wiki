@@ -30,7 +30,7 @@ http://docs.oracle.com/javase/tutorial/collections/interfaces/map.html
 1. Declare and initialize two strings
 2. Check to see if those two strings are equal
 3. Declare an array of numbers
-* Create an array of 5 numbers, print each of them out (for in or for i)
+*  Print each of the array numbers in exercise 3 out (for in or for i)
 4. Write a method that takes an array of numbers, and sums all of the numbers in the array, and returns that sum
 5. Create a list of Strings
 * Add 3 strings to it
