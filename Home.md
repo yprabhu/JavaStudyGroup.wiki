@@ -8,9 +8,11 @@ Variables/primitives/methods exercise
 6. Create a method that takes two ints and returns the modulo (remainder) of the first one, divided by the second
 7. Call this method and make sure it works
 8. Assign the values returned by these methods to new variables
-9. Add the values from h together, and store that value.
+9. Add the values from 8 together, and store that value.
 
 Conditionals and Loops exercises
+
+http://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
 
 1. Print the numbers from 1 to 10 (for i)
 2. Print the numbers from 10 to 1 (for i)
